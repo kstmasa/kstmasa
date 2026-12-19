@@ -1,6 +1,6 @@
 ## 👋 Hi I'm Masa Tseng (曾基臺) 👋
 
-## 👨🏻‍💻 .NET Developer | Flutter | Quantum Programing
+## 👨🏻‍💻 .NET Developer | Flutter 
 
 ## 🔧 Technologies & Tools
 
